@@ -1,7 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this research project, please cite the associated report and repository."
-title: "Multi-Objective Inventory Optimisation Using Genetic Algorithm and MOPSO"
-authors:
-  - family-names: Nhlapo
-    given-names: Bongani
-type: software
